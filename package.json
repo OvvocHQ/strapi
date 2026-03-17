@@ -183,7 +183,7 @@
     "typescript": "5.4.4",
     "vitest": "catalog:",
     "yalc": "1.0.0-pre.53",
-    "yargs": "17.7.2"
+    "yargs": "18.0.0"
   },
   "packageManager": "yarn@4.12.0",
   "engines": {
